@@ -29,8 +29,8 @@ A simple Solidity implementation of the classic constant product **x·y = k*
 
 ```bash
 # 1. Clone & install
-git clone https://github.com/alukic7/cp-eth-swap.git
-cd cp-eth-swap && npm install
+git clone https://github.com/dvranes1/Eth-Swap.git
+cd Eth-Swap && npm install
 
 # 2. Create env & compile
 cp .env.example .env   # fill SEPOLIA_RPC and PRIVATE_KEY
